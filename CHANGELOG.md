@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.1](https://github.com/Gildraen/dx-agents/compare/0.4.0...0.4.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* migrate to published developer setup feature ([#34](https://github.com/Gildraen/dx-agents/issues/34)) ([ea1486f](https://github.com/Gildraen/dx-agents/commit/ea1486fa1bb0673b2f73a84da9f03b16b891dd2f))
+
 ## [0.4.0](https://github.com/Gildraen/dx-agents/compare/0.3.0...0.4.0) (2026-12-09)
 
 
