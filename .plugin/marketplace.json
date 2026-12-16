@@ -1,0 +1,12 @@
+{
+  "name": "dx-agents",
+  "owner": {
+    "name": "Gildraen"
+  },
+  "plugins": [
+    {
+      "name": "dx-agents",
+      "source": "./"
+    }
+  ]
+}

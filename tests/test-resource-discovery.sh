@@ -66,6 +66,11 @@ assert.equal(plugin.repository, 'https://github.com/Gildraen/dx-agents');
 assert.equal(typeof plugin.description, 'string');
 assert.ok(Array.isArray(plugin.keywords) && plugin.keywords.every(keyword => typeof keyword === 'string'));
 assert.ok(!Object.prototype.hasOwnProperty.call(plugin, 'extensions'), 'portable plugin must not require client-specific extensions');
+const marketplace = JSON.parse(fs.readFileSync('.plugin/marketplace.json', 'utf8'));
+assert.deepEqual(Object.keys(marketplace).sort(), ['name', 'owner', 'plugins']);
+assert.match(marketplace.name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+assert.equal(typeof marketplace.owner?.name, 'string');
+assert.deepEqual(marketplace.plugins, [{ name: plugin.name, source: './' }], 'catalog must list only the root plugin, without duplicated metadata');
 for (const directory of ['agents', 'instructions']) {
   const files = fs.readdirSync(directory);
   assert.ok(files.length > 0);

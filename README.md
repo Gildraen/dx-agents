@@ -35,11 +35,44 @@ package. Compatible clients discover the existing `skills/` directory through
 the root [plugin.json](plugin.json); the skill files remain canonical here and
 are not copied into a client-specific package. Install this Git repository as
 a plugin using the client’s plugin workflow. The package format is portable,
-but installation and marketplace setup remain client-specific; this repository
-does not yet publish a plugin catalog. Pin a full commit SHA or SemVer tag for
-reproducible installs. The plugin version is tracked separately from
+but installation and marketplace setup remain client-specific. Pin a full
+commit SHA or SemVer tag for reproducible installs. The plugin version is
+tracked separately from
 repository tags. Use `<plugin-version>` for the manifest's SemVer and
 `<repository-tag>` for a repository ref that contains the plugin.
+
+### GitHub Copilot catalog
+
+Agent Plugins 1.0 does not define installation sources or marketplaces, so this
+repository publishes a catalog for GitHub Copilot clients:
+[.plugin/marketplace.json](.plugin/marketplace.json). It lists the
+root plugin through a relative `source`, so the catalog and the plugin always
+come from the same revision. A consumer declares the catalog and enables the
+plugin in its `.github/copilot/settings.json`, pinning the catalog by `ref`:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "dx-agents": {
+      "source": { "source": "github", "repo": "Gildraen/dx-agents", "ref": "<full-commit-sha>" }
+    }
+  },
+  "enabledPlugins": { "dx-agents@dx-agents": true }
+}
+```
+
+The `ref` must be a full commit SHA of a revision that contains the catalog.
+The catalog name `dx-agents` is part of every consumer's settings; do not rename
+it. Limits:
+
+- The plugin provides skills only. `instructions/` and `agents/` are not plugin
+  components, so the shared bootstrap still needs a local checkout through
+  `DX_AGENTS_HOME`.
+- Repository defaults apply in the Copilot harness. The Local harness only
+  recommends the plugin and requires a manual install.
+- The catalog location and the settings keys are conventions read by GitHub
+  Copilot clients, not part of Agent Plugins 1.0; other clients look in other
+  locations. This adapter is experimental until a consumer validates it.
 
 The repository's `agents/*.agent.md` also serve as an experimental Agent
 Profile draft based on [incubation #70](https://github.com/agentplugins/agent-plugins-spec/discussions/70):
