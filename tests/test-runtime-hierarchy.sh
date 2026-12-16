@@ -47,9 +47,7 @@ function validateHierarchy(files) {
     assert.equal(declarations.length, 1, `expected one owner: ${file}`);
     const owner = path.normalize(path.join(path.dirname(file), declarations[0][1]));
     assert.ok(owner.startsWith('agents/') && files.has(owner), `invalid owner: ${file}`);
-    const backlinks = [...files.get(owner).matchAll(/\[[^\]]+\]\(([^)]+)\)/g)];
-    assert.ok(backlinks.some(match => path.normalize(path.join(path.dirname(owner), match[1])) === file),
-      `owner missing backlink: ${file}`);
+    assert.ok(files.get(owner).includes(`\`${name}\``), `owner missing skill name: ${file}`);
     owners.set(file, owner);
   }
   assert.ok(roleNames.size > 0 && owners.size > 0, 'empty role or skill inventory');
@@ -65,9 +63,9 @@ assert.throws(() => validateHierarchy(new Map(resources).set(skill, skillContent
   /expected one owner/);
 assert.throws(() => validateHierarchy(new Map(resources).set(skill, skillContents + skillContents.match(ownerLine)[0])),
   /expected one owner/);
-const backlink = path.relative(path.dirname(owner), skill);
-assert.throws(() => validateHierarchy(new Map(resources).set(owner, resources.get(owner).split(`](${backlink})`).join(']'))),
-  /owner missing backlink/);
+const skillName = skill.split('/')[1];
+assert.throws(() => validateHierarchy(new Map(resources).set(owner, resources.get(owner).split(`\`${skillName}\``).join(''))),
+  /owner missing skill name/);
 assert.throws(() => validateHierarchy(new Map(resources).set(skill, `${skillContents}\n[missing](missing.md)\n`)),
   /missing relative resource/);
 assert.throws(() => validateHierarchy(new Map(resources).set(skill, `${skillContents}\nRead AGENTS.md again.\n`)),

@@ -23,10 +23,9 @@ skills.
 Ce role est proprietaire des skills suivants :
 
 - Demande de nouveau skill, de sa portee ou de son exposition -> utiliser le
-  skill [create-skill](../skills/create-skill/SKILL.md).
+  skill `create-skill`.
 - Demande de relecture, d'audit, de nettoyage ou d'amelioration d'un skill
-  nomme ou de tous les skills -> utiliser le skill
-  [improve-skill](../skills/improve-skill/SKILL.md).
+  nomme ou de tous les skills -> utiliser le skill `improve-skill`.
 - Demande mixte -> executer `improve-skill` sur l'existant avant
   `create-skill` seulement si une procedure distincte reste necessaire.
 - Si le besoin est une regle generale toujours applicable, proposer une

@@ -18,7 +18,7 @@ réparer ou nettoyer une worktree. Un simple inventaire reste en lecture seule.
 
 ## Compétences
 
-- [contribution-maintenance](../skills/contribution-maintenance/SKILL.md) porte
+- `contribution-maintenance` porte
   la procédure de conservation, de reprise et de nettoyage.
 
 ## Règles de travail
@@ -38,7 +38,7 @@ réparer ou nettoyer une worktree. Un simple inventaire reste en lecture seule.
   intégrée.
 - Confier publication, PR, CI et merge à [dx-contribution](contribution.agent.md).
 - Pour la pause, la reprise et le nettoyage, appliquer le skill
-  [contribution-maintenance](../skills/contribution-maintenance/SKILL.md);
+  `contribution-maintenance`;
   ne pas dupliquer ses sauvegardes ni ses critères de retrait.
 
 ## Résultat

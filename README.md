@@ -80,6 +80,8 @@ a stable `name` and persistent Markdown instructions, with an optional
 `description`. This profile convention is not part of Agent Plugins 1.0, and
 clients may ignore it. Structured `skills`, `plugins`, `model.requires` and
 `subagents` fields are not declared yet; workflow profiles are out of scope.
+Agent roles refer to skills by their declared names, not local `SKILL.md` paths;
+clients must expose those names for the workflows to be available.
 Consumers needing the complete shared bootstrap and rules must still use the
 pinned submodule and `DX_AGENTS_HOME` setup below.
 

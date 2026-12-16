@@ -22,15 +22,15 @@ evolution qui doit eviter de modifier plusieurs listes manuellement.
 
 Ce role est proprietaire de :
 
-- [scope-analysis](../skills/scope-analysis/SKILL.md) pour etablir la surface,
+- `scope-analysis` pour etablir la surface,
   les consommateurs, les contraintes et la validation discriminante.
-- [scope-planning](../skills/scope-planning/SKILL.md) pour comparer les options
+- `scope-planning` pour comparer les options
   et preparer une decision a partir d'une analyse disponible.
-- [evolution-config](../skills/evolution-config/SKILL.md) pour externaliser
+- `evolution-config` pour externaliser
   une variabilite reelle dans une configuration simple.
-- [evolution-discovery](../skills/evolution-discovery/SKILL.md) pour remplacer
+- `evolution-discovery` pour remplacer
   une enumeration par une convention de decouverte controlee.
-- [evolution-migration](../skills/evolution-migration/SKILL.md) pour faire
+- `evolution-migration` pour faire
   evoluer un contrat partage et migrer ses consommateurs.
 
 Les skills de scope servent aussi aux demandes d'analyse ou de plan seules,
