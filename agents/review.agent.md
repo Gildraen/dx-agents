@@ -20,17 +20,17 @@ d'une revue et/ou d'une correction de ses findings, ou avant un commit/push.
 
 Ce role est proprietaire de :
 
-- [review-quick](../skills/review-quick/SKILL.md) pour une revue generale de
+- `review-quick` pour une revue generale de
   lisibilite, coherence et erreurs evidentes.
-- [review-security](../skills/review-security/SKILL.md) pour l'authentification,
+- `review-security` pour l'authentification,
   les entrees non fiables, secrets, permissions ou dependances externes.
-- [review-architecture](../skills/review-architecture/SKILL.md) pour les
+- `review-architecture` pour les
   interfaces partagees, responsabilites et dependances structurantes.
-- [review-performance](../skills/review-performance/SKILL.md) pour les chemins
+- `review-performance` pour les chemins
   critiques en volume ou en latence.
-- [review-tests](../skills/review-tests/SKILL.md) pour la couverture et la
+- `review-tests` pour la couverture et la
   qualite des tests d'un comportement ajoute ou modifie.
-- [review-fix](../skills/review-fix/SKILL.md) pour verifier independamment des
+- `review-fix` pour verifier independamment des
   findings existants et traiter ceux confirmes selon le mandat.
 
 Choisir `review-quick` par defaut pour une revue generale. Les axes specialises

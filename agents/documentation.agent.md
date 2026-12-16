@@ -21,9 +21,9 @@ notamment un README, un guide utilisateur ou un document de reference.
 
 Ce role est proprietaire de :
 
-- [doc-review](../skills/doc-review/SKILL.md) pour relire ou auditer un
+- `doc-review` pour relire ou auditer un
   document existant et proposer des corrections.
-- [doc-write](../skills/doc-write/SKILL.md) pour creer, restructurer ou mettre
+- `doc-write` pour creer, restructurer ou mettre
   a jour un document.
 
 Choisir `doc-review` pour une relecture seule et `doc-write` pour une demande

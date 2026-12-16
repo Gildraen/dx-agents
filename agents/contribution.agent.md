@@ -22,7 +22,7 @@ Pour les opérations de worktree, utiliser [dx-worktree](worktree.agent.md).
 
 ## Skill
 
-- [contribution-publish](../skills/contribution-publish/SKILL.md) pour publier
+- `contribution-publish` pour publier
   une contribution, suivre ses checks et intégrer une PR lorsque le mandat
   couvre cette opération.
 

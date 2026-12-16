@@ -91,6 +91,7 @@ for (const directory of ['agents', 'instructions']) {
 const roleNames = new Set();
 for (const file of fs.readdirSync('agents')) {
   const contents = fs.readFileSync(`agents/${file}`, 'utf8');
+  assert.doesNotMatch(contents, /\]\([^)]*skills\/[^)]*\)/, `skill references must use names: ${file}`);
   const roleName = contents.match(/^name:\s*(.+)$/m)?.[1]?.trim();
   assert.ok(roleName, `missing role name: ${file}`);
   assert.ok(!roleNames.has(roleName), `duplicate role name: ${roleName}`);

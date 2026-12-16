@@ -24,10 +24,10 @@ une code review : ce cas reste couvert par le mode `review-tests` de
 
 Ce role est proprietaire de :
 
-- [tests-audit](../skills/tests-audit/SKILL.md) pour cartographier la couverture
+- `tests-audit` pour cartographier la couverture
   reelle des modules, scripts, workflows et taskfiles, puis prioriser les
   lacunes par risque.
-- [tests-complete](../skills/tests-complete/SKILL.md) pour ecrire les tests et
+- `tests-complete` pour ecrire les tests et
   scripts qui comblent les lacunes retenues, avec preuve de detection.
 
 Un audit seul utilise `tests-audit` et termine sur la cartographie. Une

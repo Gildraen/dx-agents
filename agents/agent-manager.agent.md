@@ -21,10 +21,9 @@ de correction, de renommage ou de nettoyage d'un agent.
 Ce role est proprietaire des skills suivants :
 
 - Demande de nouvel agent, de sa portee ou de son exposition -> utiliser le
-  skill [create-agent](../skills/create-agent/SKILL.md).
+  skill `create-agent`.
 - Demande de relecture, d'audit, de nettoyage ou d'amelioration d'un agent
-  nomme ou de tous les agents -> utiliser le skill
-  [improve-agent](../skills/improve-agent/SKILL.md).
+  nomme ou de tous les agents -> utiliser le skill `improve-agent`.
 - Demande mixte -> executer `improve-agent` sur l'existant avant `create-agent`
   seulement si un role distinct reste necessaire apres l'audit.
 - Si le besoin est une regle generale toujours applicable, proposer une
