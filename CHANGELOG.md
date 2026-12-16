@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.0](https://github.com/Gildraen/dx-agents/compare/0.4.1...0.5.0) (2026-12-16)
+
+
+### Features
+
+* publish a GitHub Copilot plugin catalog ([#49](https://github.com/Gildraen/dx-agents/issues/49)) ([85ac48c](https://github.com/Gildraen/dx-agents/commit/85ac48ce27fbdd02b26d3af89d2c5763a03bd90d))
+
 ## [0.4.1](https://github.com/Gildraen/dx-agents/compare/0.4.0...0.4.1) (2026-12-13)
 
 
